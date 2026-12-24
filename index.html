@@ -111,9 +111,9 @@ q:[
 {t:'The dice',s:'Six shapes, and how to read 2d6 + 3',lab:'dice',h:`
 <p>D&amp;D uses dice with 4, 6, 8, 10, 12 and 20 sides. Each is named by its number of sides, so a <b>d8</b> has eight.</p>
 <h3>Reading dice notation</h3>
-<p><b>2d6 + 3</b> means roll two six-sided dice, add them together, then add 3. The number before the d is how many dice. The number after it is how many sides.</p>
+<p><b>2d6 + 3</b> means roll two six-sided dice, add them together, then add 3. The number before the d is how many dice. The number after it is how many sides. The lowest possible result is 5 (two 1s, plus 3) and the highest is 15 (two 6s, plus 3).</p>
 <ul><li><b>The d20</b> decides whether you succeed.</li><li><b>The other dice</b> decide how much: damage, healing and similar amounts.</li><li><b>Percentile dice (d100)</b> are two d10s, one for tens and one for ones. A 00 and a 0 together make 100.</li></ul>
-<h3>Rounding</h3><p>When a rule makes you divide, round <b>down</b>, even from a half or more, unless it says otherwise.</p>`,
+<h3>Rounding</h3><p>When a rule makes you divide, round <b>down</b>, even from a half or more, unless it says otherwise. Half of 9 is 4.</p>`,
 q:[
 ['What does 3d8 mean?',['Roll three 8-sided dice and add them','Roll one die and multiply by 3','Roll eight 3-sided dice','Roll a d8 and add 3'],'First number: how many dice. Second number: how many sides.'],
 ['Which die decides whether an attack or check succeeds?',['The d20','The d6','The d12','The d100'],'The d20 is for success or failure. Other dice are mostly for amounts.'],
@@ -126,9 +126,29 @@ q:[
 <ul><li><b>Ability check:</b> you try to do something. The target is a Difficulty Class (DC).</li><li><b>Saving throw:</b> you resist something done to you. The target is also a DC.</li><li><b>Attack roll:</b> you try to hit someone. The target is their Armor Class (AC).</li></ul>
 <h3>How hard is the task?</h3>
 <table><tr><th>Difficulty</th><th>DC</th></tr><tr><td>Very easy</td><td>5</td></tr><tr><td>Easy</td><td>10</td></tr><tr><td>Medium</td><td>15</td></tr><tr><td>Hard</td><td>20</td></tr><tr><td>Very hard</td><td>25</td></tr><tr><td>Nearly impossible</td><td>30</td></tr></table>
-<h3>Advantage and Disadvantage</h3>
-<p>With <b>Advantage</b>, roll two d20s and use the higher. With <b>Disadvantage</b>, roll two and use the lower. They never stack: three sources of Advantage still mean two dice. If you have both, they cancel out and you roll one die.</p>
-<h3>Heroic Inspiration</h3><p>The DM can award it for great play. Spend it to reroll any die immediately after you roll it. You must use the new roll, and you can hold only one at a time.</p>`,
+<h3>Natural 20s and 1s</h3>
+<p>A “natural” 20 or 1 is the number showing on the die, before you add anything. On an <b>attack roll</b>, a natural 20 always hits and a natural 1 always misses. Ability checks and ordinary saving throws have no such rule: only the total counts, so a natural 20 can still fail against a very high DC.</p>
+<h2 style="margin-top:44px">Advantage and Disadvantage</h2>
+<p>Sometimes the situation helps you or gets in your way. Most of the time the game doesn't add or subtract anything for that. You roll a second d20 instead.</p>
+<ul><li><b>Advantage:</b> roll two d20s and use the <b>higher</b>.</li><li><b>Disadvantage:</b> roll two d20s and use the <b>lower</b>.</li></ul>
+<p>Then add your modifiers to the die you kept, as usual. Ignore the other die, and never add the two together.</p>
+<h3>Two worked examples</h3>
+<ul><li><b>Advantage.</b> You sneak past a guard who is busy arguing. You roll 6 and 14, keep the 14 and add 3 for Stealth. Your total is 17.</li><li><b>Disadvantage.</b> You sneak past an alert guard in noisy chain mail. You roll 6 and 14, keep the 6 and add 3. Your total is 9.</li></ul>
+<h3>Where they come from</h3>
+<p>A rule, spell or feature may grant them, or the DM may decide the situation calls for one. You don't need to memorise this list. Tap a dotted word to learn more, and later lessons cover most of them.</p>
+<table><tr><th>Advantage on your attack</th><th>Disadvantage on your attack</th></tr>
+<tr><td>An ally distracts the target with the Help action</td><td>The target took the Dodge action</td></tr>
+<tr><td>The target can't see you</td><td>You can't see the target</td></tr>
+<tr><td>The target is Prone and you're within 5 feet</td><td>The target is Prone and you're further away</td></tr>
+<tr><td>The target is Restrained or Stunned</td><td>You're Poisoned, Prone or Restrained</td></tr>
+<tr><td></td><td>You're shooting at long range, or with an enemy beside you</td></tr></table>
+<p>They affect checks and saves too. Being surprised gives you Disadvantage on Initiative, and Dodging gives you Advantage on Dexterity saves.</p>
+<h3>They don't stack, and they cancel out</h3>
+<ul><li><b>Several of the same kind:</b> three sources of Advantage still mean two dice, never three or four.</li><li><b>Any of both kinds:</b> they cancel completely and you roll one d20. This is true even with three sources of Advantage and only one of Disadvantage.</li></ul>
+<h3>Three things beginners mix up</h3>
+<ul><li><b>Damage isn't affected.</b> Advantage applies to the d20. If you hit, roll damage once, as normal.</li><li><b>The die you keep is the real roll.</b> With Advantage on an attack, a 20 on either die is a Critical Hit. With Disadvantage, you need a 20 on both.</li><li><b>Passive scores change by 5.</b> You don't roll for Passive Perception, so Advantage adds 5 and Disadvantage subtracts 5.</li></ul>
+<div class="lab" id="lab2"></div>
+<h3>Heroic Inspiration</h3><p>The DM can award it for great play. Spend it to reroll any die immediately after you roll it. You must use the new roll, and you can hold only one at a time. If you rolled with Advantage or Disadvantage, you can reroll only one of the two dice.</p><p>It isn't the same thing as Advantage: you decide to use it after you've seen the roll.</p>`,
 q:[
 ['The DC is 15 and your total is exactly 15. What happens?',['You succeed','You fail','You roll again','The DM decides'],'Meeting the target number is enough.'],
 ['You have Advantage and roll 7 and 16. Which do you use?',['16','7','23','11'],'Advantage uses the higher die. You never add the two together.'],
@@ -136,16 +156,20 @@ q:[
 ['A dragon breathes fire at you. Which kind of roll do you make?',['A saving throw','An ability check','An attack roll','No roll at all'],'You are resisting something done to you, so you make a save, usually Dexterity against fire breath.'],
 ['The DM calls a task “medium” difficulty. What is the DC?',['15','10','12','20'],'Easy is 10, medium 15, hard 20.'],
 ['When can you spend Heroic Inspiration?',['Right after rolling a die, to reroll it','Before rolling, to add 10','At the end of a session, for extra experience','When you fall to 0 HP, to stand up'],'Reroll immediately after the roll, and keep the new result.'],
-['You roll a natural 20 on an ability check against DC 30, with a +5 modifier. By the rules, do you succeed?',['No, the total of 25 is too low','Yes, a 20 always succeeds','Yes, and it counts double','Only if you are proficient'],'A natural 20 succeeds automatically on attack rolls. Ability checks and ordinary saves just use the total, though some groups play it differently.']]},
+['You roll a natural 20 on an ability check against DC 30, with a +5 modifier. By the rules, do you succeed?',['No, the total of 25 is too low','Yes, a 20 always succeeds','Yes, and it counts double','Only if you are proficient'],'A natural 20 succeeds automatically on attack rolls. Ability checks and ordinary saves just use the total, though some groups play it differently.'],
+['An ally’s Help gives you Advantage, and you hit with your sword. How do you roll damage?',['Once, as normal','Twice, and keep the higher','Twice, and add both together','Once, then add 5'],'Advantage affects the d20, not the damage dice.'],
+['You have Advantage on an attack and roll 20 and 4. What happens?',['It’s a Critical Hit','It’s a hit, but not a Critical Hit','The dice cancel out','You use the average, 12'],'The die you keep is the real roll, so the 20 counts fully.'],
+['Which of these gives you Advantage on an attack?',['The target can’t see you','The target took the Dodge action','You’re shooting at long range','You’re Poisoned'],'The other three all give you Disadvantage.'],
+['You have Disadvantage, roll 18 and 5, and add 4. The DC is 10. What happens?',['You fail with a total of 9','You succeed with a total of 22','You succeed with a total of 27','You roll a third die'],'Keep the lower die: 5 + 4 = 9, which is below 10.']]},
 {t:'Abilities and skills',s:'Six scores, their modifiers and proficiency',lab:'ability',h:`
 <p>Six abilities describe every creature. A score of 10 is an average person.</p>
-<table><tr><th>Ability</th><th>Used for</th></tr><tr><td><b>Strength</b></td><td>Lifting, climbing, most melee weapons</td></tr><tr><td><b>Dexterity</b></td><td>Balance, stealth, bows, dodging</td></tr><tr><td><b>Constitution</b></td><td>Health and stamina</td></tr><tr><td><b>Intelligence</b></td><td>Memory and reasoning</td></tr><tr><td><b>Wisdom</b></td><td>Noticing things, reading people</td></tr><tr><td><b>Charisma</b></td><td>Persuading, deceiving, performing</td></tr></table>
+<table><tr><th>Ability</th><th>Used for</th></tr><tr><td><b>Strength</b></td><td>Lifting, climbing, most melee weapons</td></tr><tr><td><b>Dexterity</b></td><td>Balance, stealth, bows, dodging</td></tr><tr><td><b>Constitution</b></td><td>Health and stamina. It adds to your Hit Points at every level</td></tr><tr><td><b>Intelligence</b></td><td>Memory and reasoning</td></tr><tr><td><b>Wisdom</b></td><td>Noticing things, reading people</td></tr><tr><td><b>Charisma</b></td><td>Persuading, deceiving, performing</td></tr></table>
 <h3>The modifier is what you add</h3>
 <p>You rarely use the score itself. Subtract 10, halve it and round down. A 16 gives +3. An 8 gives −1.</p>
 <h3>Proficiency means training</h3>
-<p>If you're proficient with a skill, saving throw or weapon, add your <b>Proficiency Bonus</b> as well. It is <b>+2 at levels 1 to 4</b> and grows from there. Add it only once to any roll.</p>
+<p>If you're proficient with a skill, saving throw or weapon, add your <b>Proficiency Bonus</b> as well. It is <b>+2 at levels 1 to 4</b> and grows from there. Add it only once to any roll. With Wisdom 14 (+2) and proficiency in Insight (+2), your Insight bonus is +4.</p>
 <h3>Skills sit on top of abilities</h3>
-<p>There are 18 skills, each a specialty of one ability. “Dexterity (Stealth)” means Dexterity modifier, plus proficiency if you have Stealth. You can still try a skill you aren't proficient in.</p>
+<p>There are 18 skills, each a specialty of one ability. “Dexterity (Stealth)” means Dexterity modifier, plus proficiency if you have Stealth. You can still try a skill you aren't proficient in: just leave out the Proficiency Bonus.</p><p>Two are easy to confuse. <b>Perception</b> (Wisdom) is spotting something, such as a hidden door. <b>Investigation</b> (Intelligence) is working out how it opens.</p>
 <ul><li><b>Str:</b> Athletics</li><li><b>Dex:</b> Acrobatics, Sleight of Hand, Stealth</li><li><b>Int:</b> Arcana, History, Investigation, Nature, Religion</li><li><b>Wis:</b> Animal Handling, Insight, Medicine, Perception, Survival</li><li><b>Cha:</b> Deception, Intimidation, Performance, Persuasion</li></ul>
 <p><b>Passive Perception</b> is what you notice without trying: 10 plus your Perception modifier.</p>`,
 q:[
@@ -159,7 +183,7 @@ q:[
 {t:'Making a character',s:'Class, background, species, scores',lab:'cls',h:`
 <ol><li><b>Choose a class.</b> It decides most of what you can do. Beginners do well with a Fighter, Rogue or Barbarian; spellcasters have more to track.</li>
 <li><b>Choose your origin.</b> Your <b>background</b> is your life before adventuring. In the 2024 rules it raises ability scores and gives you a feat, two skills and a tool. Your <b>species</b>, such as elf, dwarf or human, gives special traits like Darkvision.</li>
-<li><b>Set ability scores.</b> The simplest way is the standard array: put <b>15, 14, 13, 12, 10 and 8</b> wherever you like. Give the 15 to your class's main ability, then add the increases from your background.</li>
+<li><b>Set ability scores.</b> The simplest way is the standard array: put <b>15, 14, 13, 12, 10 and 8</b> wherever you like. Give the 15 to your class's main ability, then add the increases from your background. Rogues, Monks and Rangers want Dexterity, Wizards want Intelligence, Clerics and Druids want Wisdom, and Bards, Sorcerers and Warlocks want Charisma. Barbarians and Paladins want Strength, and Fighters want Strength or Dexterity.</li>
 <li><b>Choose an alignment.</b> A short note on your hero's outlook, such as Chaotic Good.</li>
 <li><b>Fill in the details.</b> Hit Points, Armor Class, attacks, spells, name.</li></ol>
 <h3>First-level Hit Points</h3><p>Take the highest number on your class's Hit Die and add your Constitution modifier. A Fighter uses a d10, so with +2 Constitution they start with 12.</p>
@@ -173,7 +197,7 @@ q:[
 ['At what level do you choose a subclass?',['3','1','5','10'],'In the 2024 rules every class picks its subclass at level 3.']]},
 {t:'Reading your sheet',s:'What each box is for',lab:'sheet',h:`
 <p>Your character sheet does the maths in advance. At the table you mostly glance at a number and add it to a roll. This is Tamsin Vale, a level 1 elf Fighter who used to be a soldier. You'll play Tamsin in the practice fight.</p>`,
-a:`<h3>Finding the right number quickly</h3><ul><li>The DM asks for a <b>skill</b>: use the skill bonus.</li><li>The DM asks for a <b>save</b>: use the saving throw bonus, not the skill.</li><li>You <b>attack</b>: use the attack bonus to hit, then the damage dice.</li><li>Someone attacks <b>you</b>: tell the DM whether the total meets your AC.</li></ul><p>Tamsin's sheet is shortened. A real one also lists feats, languages, tools and coins.</p>`,
+a:`<h3>Finding the right number quickly</h3><ul><li>The DM asks for a <b>skill</b>: use the skill bonus.</li><li>The DM asks for a <b>save</b>: use the saving throw bonus, not the skill.</li><li>You <b>attack</b>: a weapon entry such as “+5, 1d8 + 3” lists two things. The +5 is your attack bonus, added to the d20 to see if you hit. The 1d8 + 3 is the damage.</li><li><b>Where an attack bonus comes from:</b> your ability modifier plus your Proficiency Bonus. Strength +3 and proficiency +2 make +5.</li><li><b>Speed</b> is how many feet you can move on your turn. On a grid, one square is 5 feet, so 30 feet is six squares.</li><li>Someone attacks <b>you</b>: tell the DM whether the total meets your AC.</li></ul><p>Tamsin's sheet is shortened. A real one also lists feats, languages, tools and coins.</p>`,
 q:[
 ['An enemy’s attack total is 17. Which number on your sheet do you check?',['Armor Class','Initiative','Hit Points','Proficiency Bonus'],'If 17 meets or beats your AC, it hits.'],
 ['A weapon entry says “+5, 1d8 + 3”. What is the +5 for?',['Adding to the d20 to see if you hit','Adding to the damage','The number of attacks','The weapon’s magic level'],'First number to hit, second part for damage.'],
@@ -184,11 +208,11 @@ q:[
 <p>When a fight starts, everyone rolls <b>Initiative</b>: a Dexterity check. Highest goes first, and that order repeats every round. A round is about six seconds. If you're caught by <b>surprise</b>, you roll Initiative with Disadvantage.</p>
 <h3>What you get on your turn</h3>
 <ul><li><b>Movement</b> up to your Speed. You can split it before and after your action.</li><li><b>One action.</b> Attack, cast a spell, or something from the list below.</li><li><b>One Bonus Action,</b> but only if a rule or feature gives you something to do with it.</li><li><b>One free interaction</b> with an object, such as opening a door, and brief talking.</li></ul>
-<p>You also get <b>one Reaction</b> per round, usually on someone else's turn. It comes back at the start of your turn.</p>
+<p>You also get <b>one Reaction</b> per round, usually on someone else's turn. It comes back at the start of your turn.</p><p><b>Some examples:</b> drinking a potion and a Fighter's Second Wind are Bonus Actions. Most spells take an action, but Shield is a Reaction spell that you cast as you're being hit.</p>
 <h3>The actions</h3>
 <table><tr><th>Action</th><th>What it does</th></tr>
-<tr><td><b>Attack</b></td><td>Strike with a weapon or your fists</td></tr><tr><td><b>Dash</b></td><td>Move your Speed again</td></tr><tr><td><b>Disengage</b></td><td>Move away without provoking Opportunity Attacks</td></tr><tr><td><b>Dodge</b></td><td>Attackers you can see have Disadvantage against you</td></tr><tr><td><b>Help</b></td><td>Give an ally Advantage</td></tr><tr><td><b>Hide</b></td><td>Make a Stealth check to go unseen</td></tr><tr><td><b>Influence</b></td><td>Sway a creature's attitude</td></tr><tr><td><b>Magic</b></td><td>Cast a spell or use a magic item</td></tr><tr><td><b>Ready</b></td><td>Prepare to act when something happens</td></tr><tr><td><b>Search</b></td><td>Look for something with a Wisdom check</td></tr><tr><td><b>Study</b></td><td>Recall or work something out with Intelligence</td></tr><tr><td><b>Utilize</b></td><td>Use an object that needs an action</td></tr></table>
-<h3>Moving near enemies</h3><p>If you leave an enemy's reach, it can use its Reaction to make an <b>Opportunity Attack</b>. <b>Difficult Terrain</b>, such as rubble, costs 1 extra foot for every foot you move. Standing up from Prone costs half your Speed.</p>`,
+<tr><td><b>Attack</b></td><td>Strike with a weapon or your fists</td></tr><tr><td><b>Dash</b></td><td>Move your Speed again</td></tr><tr><td><b>Disengage</b></td><td>Move away without provoking Opportunity Attacks</td></tr><tr><td><b>Dodge</b></td><td>Attackers you can see have Disadvantage against you</td></tr><tr><td><b>Help</b></td><td>Give an ally Advantage</td></tr><tr><td><b>Hide</b></td><td>Make a Stealth check to go unseen</td></tr><tr><td><b>Influence</b></td><td>Sway a creature's attitude</td></tr><tr><td><b>Magic</b></td><td>Cast a spell or use a magic item</td></tr><tr><td><b>Ready</b></td><td>Name a trigger and a response, then use your Reaction when it happens. “When the door opens, I shoot”</td></tr><tr><td><b>Search</b></td><td>Look for something with a Wisdom check</td></tr><tr><td><b>Study</b></td><td>Recall or work something out with Intelligence</td></tr><tr><td><b>Utilize</b></td><td>Use an object that needs an action</td></tr></table>
+<h3>Moving near enemies</h3><p>If you leave an enemy's reach, it can use its Reaction to make an <b>Opportunity Attack</b>. <b>Difficult Terrain</b>, such as rubble, costs 1 extra foot for every foot you move, so 5 feet of rubble uses 10 feet of movement. Standing up from Prone costs half your Speed.</p>`,
 q:[
 ['What decides who goes first in a fight?',['Initiative rolls','Highest level','Whoever spoke first','Highest Armor Class'],'Each combatant makes a Dexterity check, and the order runs highest to lowest.'],
 ['Your Speed is 30. You move 10 feet and attack. Now what?',['You can still move up to 20 feet','Your movement is over','You can move another 30 feet','You must Dash to move again'],'You can split movement around your action.'],
@@ -203,9 +227,9 @@ q:[
 <h3>Natural 20s and 1s</h3>
 <p>A 20 on the die always hits and is a <b>Critical Hit</b>: roll all the attack's damage dice twice, then add your modifier once. A 1 on the die always misses.</p>
 <h3>Which ability?</h3>
-<p>Strength for melee, Dexterity for ranged. <b>Finesse</b> weapons such as daggers and rapiers let you use either.</p>
+<p>Strength for melee, Dexterity for ranged. <b>Finesse</b> weapons such as daggers and rapiers let you use either. Use the same one for the attack and the damage.</p>
 <p>Without a weapon you can still make an Unarmed Strike. Some classes also get extra effects from Weapon Mastery.</p><h3>Things that change the odds</h3>
-<ul><li><b>Half cover</b> gives +2 AC and <b>three-quarters cover</b> gives +5. You can't directly target someone behind total cover.</li><li><b>Shooting with an enemy within 5 feet</b> of you gives you Disadvantage, if that enemy can see you.</li><li><b>Long range:</b> a bow marked 80/320 shoots normally to 80 feet and with Disadvantage to 320.</li><li><b>Resistance</b> halves damage of that type. <b>Vulnerability</b> doubles it. <b>Immunity</b> blocks it.</li></ul>`,
+<ul><li><b>Half cover</b> gives +2 AC and <b>three-quarters cover</b> gives +5. You can't directly target someone behind total cover.</li><li><b>Shooting with an enemy within 5 feet</b> of you gives you Disadvantage, if that enemy can see you. It doesn't provoke an Opportunity Attack.</li><li><b>Long range:</b> a bow marked 80/320 shoots normally to 80 feet and with Disadvantage to 320.</li><li><b>Resistance</b> halves damage of that type, rounded down. <b>Vulnerability</b> doubles it. <b>Immunity</b> blocks it.</li></ul>`,
 q:[
 ['The goblin’s AC is 15. You roll 10 with a +5 attack bonus. Do you hit?',['Yes, 15 meets the AC','No, you need 16','No, the die must show 15','Only with Advantage'],'10 + 5 = 15, and equal is a hit.'],
 ['A critical hit with a sword that deals 1d8 + 3. What do you roll?',['2d8 + 3','2d8 + 6','1d8 + 6','1d16 + 3'],'Double the dice, not the modifier.'],
@@ -259,7 +283,7 @@ q:[
 <h3>Session zero</h3><p>Many groups meet first to agree on tone, scheduling and topics to avoid. If something in play makes you uncomfortable, say so. A good table will stop and change course.</p>
 <h3>Bring this</h3>
 <ul><li>Your character sheet and a pencil</li><li>A set of dice, or a dice app</li><li>Your spells written down, if you cast any</li><li>Snacks to share</li></ul>
-<h3>If your group uses older books</h3><p>The 2014 version is still widely played and very similar. Ask the DM which rules you're using, because details such as surprise, potions and backgrounds differ.</p>`,
+<h3>If your group uses older books</h3><p>The 2014 version is still widely played and very similar. Ask the DM which rules you're using, because some details differ:</p><ul><li><b>Surprise:</b> surprised creatures lost their first turn in 2014. Now they roll Initiative with Disadvantage.</li><li><b>Potions:</b> drinking one took an action in 2014. Now it takes a Bonus Action.</li><li><b>Ability score increases:</b> they came from your species in 2014. Now they come from your background.</li></ul>`,
 q:[
 ['You’re shy about doing voices. How can you roleplay?',['Describe what your character says and does','Let someone else speak for you','Only take part in combat','You need to learn an accent'],'Third-person description is completely normal.'],
 ['When is the best time to plan your turn?',['While others take their turns','After the DM calls your name','Before the session begins','During the DM’s narration'],'Things change, but having an idea ready keeps the game quick.'],
@@ -272,7 +296,7 @@ q:[
 const GLOSS=`Ability check|A d20 roll plus an ability modifier (and proficiency, if it applies) to do something uncertain.|You try to climb a wet wall. The DM says, “Roll a Strength check, using Athletics.”|3|ability checks,Ability checks
 Ability modifier|(Score − 10) ÷ 2, rounded down. The number you add to rolls.|Strength 16 gives +3, so you add 3 whenever you roll with Strength.|4|ability modifier,modifiers,modifier
 Action|The main thing you do on your turn: Attack, Dash, Disengage, Dodge, Help, Hide, Influence, Magic, Ready, Search, Study or Utilize.|“For my action, I attack the ogre.”|7|actions,action,an action
-Advantage|Roll two d20s and use the higher.|The guard is distracted, so you sneak past with Advantage: you roll 4 and 15, and use the 15.|3|
+Advantage|Something helps you, so roll two d20s and use the higher. It never adds more than one extra die, and any Disadvantage cancels it.|The guard is distracted, so you sneak past with Advantage: you roll 4 and 15, and use the 15.|3|
 Alignment|A short label for your hero’s outlook, from Lawful Good to Chaotic Evil.|A Chaotic Good thief breaks laws to help people.|5|alignment
 Armor Class (AC)|The number an attack must meet or beat to hit you.|“Does a 16 hit?” “My AC is 17, so no.”|8|Armor Class,AC
 Athletics|The Strength skill for climbing, jumping and swimming.|You leap between rooftops and roll Athletics.|4|
@@ -300,7 +324,7 @@ Dexterity|Agility, balance and coordination.|You use it to shoot a bow, sneak or
 Dice notation|Shorthand for a roll. 2d6 + 3 means two six-sided dice, added together, plus 3.|A greatsword deals 2d6. You roll 4 and 5, for 9.|2|dice notation
 Difficult Terrain|Ground where each foot of movement costs 1 extra foot.|Crossing 15 feet of deep mud uses up 30 feet of movement.|7|
 Difficulty Class (DC)|The number a check or saving throw must meet or beat.|The lock is DC 15. Your total is 15, so it clicks open.|3|Difficulty Class,DC
-Disadvantage|Roll two d20s and use the lower.|You shoot while Prone, so you roll 18 and 6, and must use the 6.|3|
+Disadvantage|Something hinders you, so roll two d20s and use the lower. It never adds more than one extra die, and any Advantage cancels it.|You shoot while Prone, so you roll 18 and 6, and must use the 6.|3|
 Disengage|The action that lets you move without provoking Opportunity Attacks this turn.|A hurt Wizard Disengages and walks away from the orc safely.|7|
 Dodge|The action that gives attackers you can see Disadvantage until your next turn.|You hold the doorway and Dodge while your friends escape.|7|
 Dungeon Master (DM)|The person who describes the world, plays its other characters and applies the rules.|“I ask the DM whether the barkeep looks nervous.”|1|Dungeon Master,DM
@@ -411,7 +435,7 @@ function learn(){
 function lesson(i){const l=LESSONS[i];
  app.innerHTML=`<article class="band"><div class="in"><p><a href="#learn">All lessons</a> · Lesson ${i+1} of ${LESSONS.length}</p><h1>${l.t}</h1>${l.h}${l.lab?'<div class="lab" id="lab"></div>':''}${l.a||''}
  <div class="row"><button class="go" id="check">Quiz me on this (${l.q.length} questions)</button>${i<LESSONS.length-1?cta('lesson-'+(i+2),'Skip to the next lesson',''):cta('play','Fight the goblin','')}</div></div></article>`;
- if(l.lab)LAB[l.lab]($('#lab'));
+ if(l.lab)LAB[l.lab]($('#lab'));if($('#lab2'))LAB.adv($('#lab2'));
  on('#check',()=>startQuiz(idsFor(i),l.t,i))}
 const roll=(m)=>{const a=R(20),b=R(20);return m=='adv'?{v:Math.max(a,b),t:`${a} and ${b}, keep ${Math.max(a,b)}`}:m=='dis'?{v:Math.min(a,b),t:`${a} and ${b}, keep ${Math.min(a,b)}`}:{v:a,t:''+a}};
 const odds=(need,m,atk)=>{let p=(21-need)/20;p=Math.min(atk?.95:1,Math.max(atk?.05:0,p));return Math.round(100*(m=='adv'?1-(1-p)**2:m=='dis'?p*p:p))};
@@ -422,6 +446,10 @@ dice(el){let c=1;el.innerHTML=`<h3>Roll some dice</h3><div class="row"><label fo
 test(el){el.innerHTML=`<h3>Try a d20 test</h3><label for="tdc">Difficulty Class: <output id="o1"></output></label><input type="range" id="tdc" min="5" max="30" value="15"><label for="tm">Your modifier: <output id="o2"></output></label><input type="range" id="tm" min="-2" max="12" value="5">${modeSel('tmo')}<p id="ch"></p><button class="go" id="tr">Roll</button><p class="out" aria-live="polite"></p>`;
  const v=()=>[+$('#tdc').value,+$('#tm').value,$('#tmo').value],u=()=>{const[d,m,a]=v();$('#o1').textContent=d;$('#o2').textContent=sg(m);$('#ch').innerHTML=`You need <b>${d-m<=1?'any roll':d-m>20?'more than a 20':d-m+' or higher'}</b> on the die. Chance: <b>${odds(d-m,a)}%</b>.`};
  on('#tdc,#tm,#tmo',u,'input');u();on('#tr',()=>{const[d,m,a]=v(),r=roll(a),t=r.v+m;el.querySelector('.out').innerHTML=`Die: ${r.t}. Total ${r.v} ${m<0?'−':'+'} ${Math.abs(m)} = <b>${t}</b>. <span class="${t>=d?'good':'bad'}">${t>=d?'Success':'Failure'} against DC ${d}</span>`})},
+adv(el){const M=[['','One die'],['adv','Advantage'],['dis','Disadvantage']];el.innerHTML=`<h3>See how much it helps</h3><p>Pick the number you need on the die, before modifiers.</p><label for="vn">You need: <output id="vo"></output></label><input type="range" id="vn" min="2" max="20" value="11"><div id="vb"></div><p id="vt"></p><div class="row"><button class="go" data-m="adv">Roll with Advantage</button><button data-m="dis">Roll with Disadvantage</button></div><p class="out" aria-live="polite"></p>`;
+ const u=()=>{const n=+$('#vn').value,p=odds(n,''),g=odds(n,'adv')-p;$('#vo').textContent=n==20?'20':n+' or higher';$('#vb').innerHTML=M.map(m=>{const o=odds(n,m[0]);return`<div style="margin:10px 0"><b>${m[1]}: ${o==100?'over 99':o==0?'under 1':o}%</b><div class="bar"><i style="width:${o}%"></i></div></div>`}).join('');$('#vt').textContent=`Here Advantage adds about ${g} percentage points to your chance, and Disadvantage takes away about ${p-odds(n,'dis')}. The effect is biggest when the odds are close to even.`};
+ on('#vn',u,'input');u();
+ on('#lab2 button',b=>{const n=+$('#vn').value,m=b.dataset.m,x=R(20),y=R(20),k=m=='adv'?Math.max(x,y):Math.min(x,y),s=k>=n;el.querySelector('.out').innerHTML=`<span class="big">${x} and ${y}</span><br>Keep the ${x==y?'number, since both match':(m=='adv'?'higher':'lower')+': '+k}. You needed ${n}. <span class="${s?'good':'bad'}">${s?'Success.':'Failure.'}</span>${x!=y&&(Math.max(x,y)>=n)!=(Math.min(x,y)>=n)?' The other die would have gone the other way.':''}`})},
 ability(el){el.innerHTML=`<h3>Turn a score into a modifier</h3><label for="as">Ability score: <output id="ao"></output></label><input type="range" id="as" min="1" max="20" value="16"><div class="row"><label><input type="checkbox" id="ap" checked style="min-height:22px;width:22px;height:22px;vertical-align:middle;accent-color:#a5162d"> Proficient (level 1, so +2)</label></div><p class="out" id="aw" aria-live="polite"></p>`;
  const u=()=>{const s=+$('#as').value,m=Math.floor((s-10)/2),p=$('#ap').checked;$('#ao').textContent=s;$('#aw').innerHTML=`<span class="big">${sg(m+(p?2:0))}</span><br>(${s} − 10) ÷ 2, rounded down, is ${sg(m)}.${p?` Proficiency adds 2.`:''} Add this to your d20.`};on('#as,#ap',u,'input');u()},
 cls(el){const C={'Hit things hard':[['Barbarian','d12','Strength','Rage makes you tough and simple to play'],['Fighter','d10','Strength or Dexterity','Reliable with every weapon and armor'],['Paladin','d10','Strength and Charisma','Armored warrior with holy magic']],'Be sneaky or quick':[['Rogue','d8','Dexterity','Big damage from good positioning, and many skills'],['Monk','d8','Dexterity and Wisdom','Fast martial artist'],['Ranger','d10','Dexterity and Wisdom','Hunter with some nature magic']],'Cast powerful spells':[['Wizard','d6','Intelligence','The widest choice of spells'],['Sorcerer','d6','Charisma','Fewer spells, bent to your will'],['Warlock','d8','Charisma','Few slots, back after a Short Rest']],'Support the group':[['Cleric','d8','Wisdom','Heals, protects and can wear armor'],['Bard','d8','Charisma','Inspires allies and talks well'],['Druid','d8','Wisdom','Nature magic and animal shapes']]};
@@ -476,7 +504,7 @@ function quizMenu(){const m=S.miss.length;
 function quiz(){const r=S.run;if(!r)return quizMenu();const n=r.items.length;if(r.i>=n)return result();
  const it=r.items[r.i];app.innerHTML=`<section class="band"><div class="in"><p>${r.name} · Question ${r.i+1} of ${n} · ${r.ok} right so far</p><div class="bar"><i style="width:${r.i/n*100}%"></i></div><h2 style="margin-top:26px;max-width:26ch" tabindex="-1" id="qh">${it.q}</h2><div class="opts">${it.a.map(k=>`<button data-k="${k}">${it.o[k]}</button>`).join('')}</div><div id="why" aria-live="polite"></div><div class="row"><button id="quit">Leave this quiz</button></div></div></section>`;
  const show=(k)=>{document.querySelectorAll('.opts button').forEach(b=>{b.disabled=true;if(b.dataset.k==0)b.className='r';else if(b.dataset.k==k)b.className='w'});const g=k==0;
-  $('#why').innerHTML=`<p><span class="${g?'good':'bad'}">${g?'Correct.':`Not quite. The answer is “${it.o[0]}”.`}</span> ${it.e}</p><button class="go" id="nx">${r.i+1<n?'Next question':'See your result'}</button>`;
+  $('#why').innerHTML=`<p><span class="${g?'good':'bad'}">${g?'Correct.':`Not quite. The answer is “${it.o[0]}”.`}</span> ${it.e}${!g&&it.id?` <a href="#lesson-${lessonOf(it.id)+1}">Read about it in lesson ${lessonOf(it.id)+1}</a>. Your quiz will wait under the Quiz tab.`:''}</p><button class="go" id="nx">${r.i+1<n?'Next question':'See your result'}</button>`;
   linkTerms($('#qh'),'','q');$('#nx').focus({preventScroll:true});$('#nx').scrollIntoView({block:'nearest'});on('#nx',()=>{r.i++;r.log=null;save();scrollTo(0,0);quiz();$('#qh')?.focus({preventScroll:true})})};
  on('.opts button',b=>{const k=+b.dataset.k;if(r.log!=null)return;r.log=k;if(k==0){r.ok++;if(it.id)S.miss=S.miss.filter(x=>x!=it.id)}else{r.wrong.push(r.i);if(it.id&&!S.miss.includes(it.id))S.miss.push(it.id)}save();show(k)});
  on('#quit',()=>{S.run=null;save();quizMenu()});if(r.log!=null)show(r.log)}
